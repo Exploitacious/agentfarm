@@ -57,7 +57,7 @@ agentfarm/
 ├── hermes/              # Hermes bot (Phase 3)
 ├── proxmox/             # Unified PVE helper
 │   └── pve-helper.sh    # bot-type menu + OS picker + LXC factory
-└── IDEAS.md             # repo-scoped backlog
+└── IDEAS.md             # ideas and reference (open work is in Linear)
 ```
 
 ## Personal content stays out
